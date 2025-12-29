@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Islami</string>
+    <string name="quran">Quran\n</string>
+    <string name="radio">Radio\n</string>
+    <string name="sebha">Tasbeh</string>
+    <string name="hadith">Hadith</string>
+</resources>
