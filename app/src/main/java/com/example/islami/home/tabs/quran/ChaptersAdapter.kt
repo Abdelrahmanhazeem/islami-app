@@ -1,10 +1,11 @@
 package com.example.islami.home.tabs.quran
 
+import android.annotation.SuppressLint
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.example.islami.databinding.ItemChapterBinding
-import com.example.islami.models.Chapter
+import com.example.islami.model.Chapter
 
 class ChaptersAdapter(val chapters: List<Chapter>) :
     RecyclerView.Adapter<ChaptersAdapter.ViewHolder>() {
@@ -16,6 +17,7 @@ class ChaptersAdapter(val chapters: List<Chapter>) :
         return ViewHolder(itemBinding)
     }
 
+    @SuppressLint("SetTextI18n")
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
         val chapter = chapters[position]
 

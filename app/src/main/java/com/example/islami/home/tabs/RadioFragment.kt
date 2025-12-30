@@ -14,7 +14,7 @@ class RadioFragment : Fragment() {
         inflater: LayoutInflater,
         container: ViewGroup?,
         savedInstanceState: Bundle?
-    ): View? {
+    ): View {
         viewBinding = FragmentRadioBinding.inflate(inflater, container, false)
         return viewBinding.root
     }
