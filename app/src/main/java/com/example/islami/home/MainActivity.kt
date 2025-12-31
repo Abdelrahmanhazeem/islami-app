@@ -5,9 +5,9 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
 import com.example.islami.R
 import com.example.islami.databinding.ActivityMainBinding
-import com.example.islami.home.tabs.HadithFragment
 import com.example.islami.home.tabs.RadioFragment
 import com.example.islami.home.tabs.TasbehFragment
+import com.example.islami.home.tabs.hadith.HadithFragment
 import com.example.islami.home.tabs.quran.QuranFragment
 
 class MainActivity : AppCompatActivity() {
@@ -21,7 +21,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(binding.root)
         binding.bvNavigationBar.setOnItemSelectedListener { menuItem ->
 
-            var fragment: Fragment = when (menuItem.itemId) {
+            val fragment: Fragment = when (menuItem.itemId) {
                 R.id.navigation_quran -> {
                     QuranFragment()
                 }

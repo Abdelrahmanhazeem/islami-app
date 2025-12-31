@@ -1,6 +1,6 @@
 package com.example.islami.home
 
-import com.example.islami.models.Chapter
+import com.example.islami.model.Chapter
 
 object AppConstants {
 
@@ -119,7 +119,9 @@ object AppConstants {
         "الإخلاص",
         "الفلق",
         "الناس"
-    ); // List (listOf()) for Read only
+    )
+
+    // List (listOf()) for Read only
     val englishQuranSuras = listOf(
         "Al-Fatiha",
         "Al-Baqarah",
@@ -235,7 +237,7 @@ object AppConstants {
         "Al-Ikhlas",
         "Al-Falaq",
         "An-Nas"
-    );
+    )
     val versesNumber = listOf(
         "7",
         "286",

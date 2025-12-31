@@ -1,4 +1,4 @@
-package com.example.islami.models
+package com.example.islami.model
 
 data class Chapter(
     val index: Int,
